@@ -27,8 +27,8 @@ Básicamente, convierte ```fzf``` en un entorno interactivo de prueba de comando
 * ```'$*'```: Este es el quid de cómo se pasan los argumentos. 
     
 > *  ```$*```: En Zsh (y Bash), dentro de comillas dobles (```"..."```) como las que definen el alias, $* se expande a todos los argumentos pasados al alias (o función), unidos en una sola cadena, separados por el primer carácter de la variable ```IFS``` (normalmente un espacio).
-> Las comillas simples (```'...'```) alrededor de ```$*``` aseguran que, después de la expansión de ```$*``` por el shell, la cadena resultante se pase a ```fzf``` como un único argumento para la opción ```-q```, incluso si contiene espacios.
-> Ejemplo: Si ejecutas ```ttcmd ls -l /home```, el shell expandirá ```$*``` a ```"ls -l /home"```. Entonces, ```fzf``` se iniciará con ```ls -l /home`` ya escrito en su barra de búsqueda.
+> * Las comillas simples (```'...'```) alrededor de ```$*``` aseguran que, después de la expansión de ```$*``` por el shell, la cadena resultante se pase a ```fzf``` como un único argumento para la opción ```-q```, incluso si contiene espacios.
+> * Ejemplo: Si ejecutas ```ttcmd ls -l /home```, el shell expandirá ```$*``` a ```"ls -l /home"```. Entonces, ```fzf``` se iniciará con ```ls -l /home`` ya escrito en su barra de búsqueda.
 
 6. ```--prompt '│ '```: Personaliza el indicador (prompt) que muestra ```fzf``` a la izquierda de la barra de búsqueda. En este caso, será una barra vertical (```│```) seguida de un espacio.
 7. ```--pointer '― '```: Personaliza el carácter que señala la línea "seleccionada" (aunque aquí no hay líneas seleccionables). Se usará un guion largo (―) seguido de un espacio.
