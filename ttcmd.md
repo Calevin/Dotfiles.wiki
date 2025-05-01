@@ -31,3 +31,12 @@ Básicamente, convierte ```fzf``` en un entorno interactivo de prueba de comando
 > Ejemplo: Si ejecutas ```ttcmd ls -l /home```, el shell expandirá ```$*``` a ```"ls -l /home"```. Entonces, ```fzf``` se iniciará con ```ls -l /home`` ya escrito en su barra de búsqueda.
 
 6. ```--prompt '│ '```: Personaliza el indicador (prompt) que muestra ```fzf``` a la izquierda de la barra de búsqueda. En este caso, será una barra vertical (```│```) seguida de un espacio.
+7. ```--pointer '― '```: Personaliza el carácter que señala la línea "seleccionada" (aunque aquí no hay líneas seleccionables). Se usará un guion largo (―) seguido de un espacio.
+8. ```--preview-window=up:99%```: Configura la ventana de vista previa (preview) de fzf.
+* ```up```: La posiciona en la parte superior de la pantalla.
+* ```99%```: Hace que ocupe el 99% de la altura de la terminal, dejando muy poco espacio para la lista de selección (que de todos modos está vacía).
+9. ```--preview='eval {q}'```: Esta es la parte más importante y la que define la funcionalidad principal.
+* ```--preview```: Especifica un comando que fzf ejecutará para generar el contenido de la ventana de vista previa.
+* ```{q}```: Es un marcador de posición especial de ```fzf``` que se reemplaza dinámicamente por el contenido actual de la barra de búsqueda (la query).
+* ```eval```: Es un comando incorporado del shell que toma una cadena como argumento y la ejecuta como si fuera un comando del shell.
+* ```eval {q}```: Significa: "Toma lo que el usuario esté escribiendo en la barra de búsqueda de fzf (```{q}```) y ejecútalo como un comando (```eval``). La salida de ese comando se mostrará en la ventana de vista previa".
