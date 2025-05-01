@@ -16,3 +16,11 @@ Es una herramienta fantástica para:
 * Comprobación de sintaxis/efecto: Útil para comandos complejos o para asegurarte de que hacen lo que esperas antes de ejecutarlos "de verdad".
 
 Básicamente, convierte ```fzf``` en un entorno interactivo de prueba de comandos con vista previa en vivo. Al presionar Enter en ```fzf```, como no hay nada que seleccionar, probablemente simplemente saldrá de ```fzf``` sin ejecutar el comando final en el shell padre (la ejecución ocurre solo para la vista previa vía ```eval```).
+
+## Análisis de sus componentes:
+1. ```alias ttcmd="..."```: Define un alias llamado ```ttcmd```. Cuando se escribe ```ttcmd``` seguido de argumentos en la terminal Zsh, se sustituirá por el comando completo entre comillas.
+2. ```echo ''```: Este comando simplemente imprime una línea vacía en la salida estándar (stdout).
+3. ```|```: El operador de tubería (pipe). Redirige la salida estándar del comando anterior (```echo ''```) para que sea la entrada estándar (stdin) del siguiente comando (```fzf ...```).
+4. ```fzf ...```: Invoca al buscador difuso ```fzf```. Normalmente, ```fzf``` leería líneas de su entrada estándar para presentarlas como opciones seleccionables. Sin embargo, aquí solo recibe una línea vacía de echo '', por lo que no habrá elementos para seleccionar. El propósito aquí es diferente.
+5. ```-q '$*'```:
+* ```-q``` (o ```--query```): Esta opción de ```fzf``` pre-rellena el campo de búsqueda con el texto proporcionado.
