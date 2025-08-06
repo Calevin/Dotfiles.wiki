@@ -48,5 +48,16 @@ sudo pacman -S ttf-jetbrains-mono ttf-zed-mono-nerd
 sudo pacman -S clipse
 ```
 
+### Previsualizacion de imagen con kitty
+Requiere estos cambios en el rc.conf
+```
+set preview_images true
+set preview_images_method kitty
+```
+y esta dependencia
+```
+sudo pacman -S python-pillow
+```
+
 ### Links:
 https://gist.github.com/mjkstra/96ce7a5689d753e7a6bdd92cdc169bae
