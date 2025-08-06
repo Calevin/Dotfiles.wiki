@@ -11,6 +11,18 @@ cat /sys/firmware/efi/fw_platform_size
 ```
 Resultado esperado 64 o 32
 
+### Instalar chaotic aur
+Chaotic-AUR es un repositorio no oficial para Arch Linux que proporciona paquetes precompilados, facilitando la instalación de software que normalmente requiere compilación desde el código fuente en el AUR (Arch User Repository).
+
+[Guia](https://aur.chaotic.cx/docs)
+
+
+### Usar reflecto para evitar time out en los mirrors
+```
+sudo pacman -S reflector
+
+reflector --latest 10 --protocol https --sort rate | sudo tee /etc/pacman.d/mirrorlist
+```
 
 ### Links:
 https://gist.github.com/mjkstra/96ce7a5689d753e7a6bdd92cdc169bae
