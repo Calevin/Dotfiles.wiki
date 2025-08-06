@@ -33,6 +33,10 @@ sudo pacman -S fzf zoxide bat btop fastfetch tldr duf inxi
 ```
 sudo pacman -S hyprland hyprlock hypridle hyprshot hyprsunset
 ```
+Barra, lanzador y centro de notificaciones
+```
+sudo pacman -S waybar wofi swaync
+```
 
 ### Links:
 https://gist.github.com/mjkstra/96ce7a5689d753e7a6bdd92cdc169bae
