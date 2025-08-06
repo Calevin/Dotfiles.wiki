@@ -38,5 +38,10 @@ Barra, lanzador y centro de notificaciones
 sudo pacman -S waybar wofi swaync
 ```
 
+### Fuentes
+```
+sudo pacman -S ttf-jetbrains-mono ttf-zed-mono-nerd
+```
+
 ### Links:
 https://gist.github.com/mjkstra/96ce7a5689d753e7a6bdd92cdc169bae
