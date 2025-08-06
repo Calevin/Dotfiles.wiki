@@ -50,7 +50,7 @@ sudo pacman -S clipse
 ```
 [clipse](https://github.com/savedra1/clipse)
 
-### Previsualizacion de imagen con kitty
+### Ranger y previsualizacion de imagen con kitty
 Requiere estos cambios en el rc.conf
 ```
 set preview_images true
@@ -59,6 +59,11 @@ set preview_images_method kitty
 y esta dependencia
 ```
 sudo pacman -S python-pillow
+```
+
+## Instalacion de yazi (por defecto tiene previsualizaciones)
+```
+sudo pacman -S yazi ffmpeg 7zip jq poppler fd ripgrep fzf zoxide resvg imagemagick
 ```
 
 ### Links:
