@@ -37,6 +37,7 @@ Barra, lanzador y centro de notificaciones
 ```
 sudo pacman -S waybar wofi swaync
 ```
+[Swaync](https://github.com/ErikReider/SwayNotificationCenter)
 
 ### Fuentes
 ```
@@ -47,6 +48,7 @@ sudo pacman -S ttf-jetbrains-mono ttf-zed-mono-nerd
 ```
 sudo pacman -S clipse
 ```
+[clipse](https://github.com/savedra1/clipse)
 
 ### Previsualizacion de imagen con kitty
 Requiere estos cambios en el rc.conf
