@@ -24,5 +24,10 @@ sudo pacman -S reflector
 reflector --latest 10 --protocol https --sort rate | sudo tee /etc/pacman.d/mirrorlist
 ```
 
+### Paquetes habituales
+```
+sudo pacman -S fzf zoxide bat btop fastfetch tldr duf inxi
+```
+
 ### Links:
 https://gist.github.com/mjkstra/96ce7a5689d753e7a6bdd92cdc169bae
