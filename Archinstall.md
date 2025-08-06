@@ -29,5 +29,10 @@ reflector --latest 10 --protocol https --sort rate | sudo tee /etc/pacman.d/mirr
 sudo pacman -S fzf zoxide bat btop fastfetch tldr duf inxi
 ```
 
+### Paquetes hyprland
+```
+sudo pacman -S hyprland hyprlock hypridle hyprshot hyprsunset
+```
+
 ### Links:
 https://gist.github.com/mjkstra/96ce7a5689d753e7a6bdd92cdc169bae
