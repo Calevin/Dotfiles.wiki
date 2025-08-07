@@ -72,6 +72,23 @@ sudo pacman -S zathura zathura-pdf-mupdf zathura-djvu zathura-ps
 ```
 
 ## Teclado
+```/etc/vconsole.conf```
+```
+KEYMAP=la-latin1
+XKBLAYOUT=latam
+XKBMODEL=pc105
+XKBOPTIONS=terminate:ctrl_alt_bksp
+```
+Hyprld
+```
+input {
+    kb_layout = latam
+    kb_variant =
+    kb_model = pc105
+    kb_options = terminate:ctrl_alt_bksp
+    kb_rules = evdev
+```
+
 ```/etc/locale.conf```
 ```
 LANG=es_AR.UTF-8
