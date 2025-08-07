@@ -71,5 +71,13 @@ sudo pacman -S yazi ffmpeg 7zip jq poppler fd ripgrep fzf zoxide resvg imagemagi
 sudo pacman -S zathura zathura-pdf-mupdf zathura-djvu zathura-ps
 ```
 
+## Teclado
+```/etc/locale.conf```
+```
+LANG=es_AR.UTF-8
+KEYMAP=la-latin1
+XKBLAYOUT=latam
+```
+
 ### Links:
 https://gist.github.com/mjkstra/96ce7a5689d753e7a6bdd92cdc169bae
