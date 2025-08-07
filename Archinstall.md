@@ -66,5 +66,10 @@ sudo pacman -S python-pillow
 sudo pacman -S yazi ffmpeg 7zip jq poppler fd ripgrep fzf zoxide resvg imagemagick
 ```
 
+## Zathura (visor PDFs)
+```
+sudo pacman -S zathura zathura-pdf-mupdf zathura-djvu zathura-ps
+```
+
 ### Links:
 https://gist.github.com/mjkstra/96ce7a5689d753e7a6bdd92cdc169bae
