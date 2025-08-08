@@ -14,5 +14,8 @@ sudo mv AtomOneDarkTheme-main /usr/share/themes
 gsettings set org.gnome.desktop.interface gtk-theme "AtomOneDarkTheme-main"
 ```
 
+[Skeuos Cyan](https://www.gnome-look.org/p/1441725)
+
 [AtomOneDarkTheme](https://github.com/UnnatShaneshwar/AtomOneDarkTheme)
+
 [Video](https://www.youtube.com/watch?v=T4dyQqu1Fo0)
