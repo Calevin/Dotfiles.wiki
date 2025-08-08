@@ -19,3 +19,6 @@ gsettings set org.gnome.desktop.interface gtk-theme "AtomOneDarkTheme-main"
 [AtomOneDarkTheme](https://github.com/UnnatShaneshwar/AtomOneDarkTheme)
 
 [Video](https://www.youtube.com/watch?v=T4dyQqu1Fo0)
+
+### Iconos
+[Flat Remix ICON theme](https://www.opendesktop.org/p/1012430)
