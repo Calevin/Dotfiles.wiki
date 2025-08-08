@@ -1,0 +1,18 @@
+## Cursor
+[BreezeX Dark](https://github.com/ful1e5/BreezeX_Cursor)
+
+## Gtk Theme
+```
+gsettings get org.gnome.desktop.interface gtk-theme
+
+wget https://github.com/UnnatShaneshwar/AtomOneDarkTheme/archive/refs/heads/main.zip
+
+unzip main.zip 
+
+sudo mv AtomOneDarkTheme-main /usr/share/themes
+
+gsettings set org.gnome.desktop.interface gtk-theme "AtomOneDarkTheme-main"
+```
+
+[AtomOneDarkTheme](https://github.com/UnnatShaneshwar/AtomOneDarkTheme)
+[Video](https://www.youtube.com/watch?v=T4dyQqu1Fo0)
