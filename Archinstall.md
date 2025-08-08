@@ -96,5 +96,14 @@ KEYMAP=la-latin1
 XKBLAYOUT=latam
 ```
 
+## Fix githug-desktop blurry (o cualquier app que use electro)
+```
+# Antes:
+Exec=/usr/bin/github-desktop --uri=%U
+
+# Despues:
+Exec=/usr/bin/github-desktop --enable-features=UseOzonePlatform --ozone-platform=wayland --uri=%U
+```
+
 ### Links:
 https://gist.github.com/mjkstra/96ce7a5689d753e7a6bdd92cdc169bae
