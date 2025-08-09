@@ -9,7 +9,7 @@ wget https://github.com/UnnatShaneshwar/AtomOneDarkTheme/archive/refs/heads/main
 
 unzip main.zip 
 
-sudo mv AtomOneDarkTheme-main /usr/share/themes
+mv AtomOneDarkTheme-main ~/.local/share/themes
 
 gsettings set org.gnome.desktop.interface gtk-theme "AtomOneDarkTheme-main"
 ```
@@ -21,4 +21,8 @@ gsettings set org.gnome.desktop.interface gtk-theme "AtomOneDarkTheme-main"
 [Video](https://www.youtube.com/watch?v=T4dyQqu1Fo0)
 
 ### Iconos
+```
+mv Flat-Remix-Cyan-Dark ~/.local/share/icons
+``` 
+
 [Flat Remix ICON theme](https://www.opendesktop.org/p/1012430)
